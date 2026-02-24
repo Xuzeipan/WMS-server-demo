@@ -3,3 +3,5 @@ dist
 .env
 /data/*.db
 CLAUDE.md
+./claude
+.DS_Store
